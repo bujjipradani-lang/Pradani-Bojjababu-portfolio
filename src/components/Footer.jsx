@@ -18,6 +18,10 @@ function Footer() {
         <a href="mailto:bujjipradani@gmail.com">
           Email
         </a>
+
+        <a href="/resume.html" target="_blank" rel="noreferrer">
+          Resume
+        </a>
       </div>
 
       <p className="footer-copy">
